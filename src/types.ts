@@ -1,0 +1,2 @@
+export type Doctor={id:number;fullName:string;specialty:string;email:string;phone?:string;qualification?:string;experienceYears?:number;consultationFee?:number;imageUrl?:string;bio?:string;active:boolean};
+export type Appointment={id:number;patientName:string;patientEmail:string;patientPhone:string;doctor:Doctor;appointmentDate:string;appointmentTime:string;reason?:string;status:'PENDING'|'CONFIRMED'|'COMPLETED'|'CANCELLED'};
